@@ -1,21 +1,58 @@
-# 💫 About Me:
-# Hi, I'm Ganesh Dhere<br><br>AI & Full-Stack Developer focused on building intelligent, production-ready applications.<br><br>I work across **AI/ML, LLM applications, RAG systems, backend services, and modern web applications**.<br><br>> Building systems that turn AI research into useful products.<br>--><br>
+<p align="center">
+  <img src="assets/banner.png" alt="Minimal dark AI developer workspace" width="100%" />
+</p><h1 align="center">Ganesh Dhere</h1><p align="center">
+  <strong>AI/ML Engineer · Generative AI · Data Science</strong>
+</p><p align="center">
+  I build practical AI systems across machine learning, computer vision, NLP, and LLM-powered applications.
+</p><p align="center">
+  <a href="https://www.linkedin.com/in/ganeshdhere/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/ganesh-dhere">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>About
+- Focused on applied AI, machine learning, deep learning, and Generative AI.
+- Interested in building useful products with LLMs, RAG, NLP, and computer vision.
+- Enjoy turning research ideas into working applications.
+Featured Projects
+Project	What it does	Core technologies
+TalkLens	Accessibility-focused system combining vision assistance for blind users with sign-language recognition for communication support.	Computer Vision, Object Detection, Depth Estimation, Sign Language Recognition
+VisionSpeak	AI vision assistant designed to describe surroundings, recognize objects and obstacles, and provide audio feedback.	Python, Computer Vision, Object Detection, Audio
+DocuQuery	CPU-conscious document question-answering system for querying PDFs with a retrieval-augmented generation pipeline.	Python, Streamlit, FAISS, Sentence Transformers, LLaMA.cpp, pdfplumber
+ScholarSphere AI	Research-paper discovery and recommendation concept for students exploring academic topics.	SBERT, TF-IDF, NLP, arXiv API
+SkillBridge AI	Resume-to-role matching concept that highlights relevant skills and potential skill gaps.	Python, NLP, Embeddings, Resume Parsing
+Multimodal Knowledge Assistant	Exploration of an enterprise knowledge assistant combining document understanding, OCR, retrieval, and LLM responses.	OCR, RAG, LLMs, Vector Search
 
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ganeshdhere/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dhereganesh9022@gmail.com) 
+Add direct repository links to the project names once the corresponding repositories are published.
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Fonts](https://img.shields.io/badge/Adobe%20Fonts-000B1D.svg?style=for-the-badge&logo=Adobe%20Fonts&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=ganesh-dhere&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=ganesh-dhere&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ganesh-dhere&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+Technical Skills
+Programming: Python, SQL, JavaScript
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ganesh-dhere&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+Machine Learning: Scikit-learn, feature engineering, model evaluation, classification, regression
 
----
-[![](https://komarev.com/ghpvc/?username=ganesh-dhere&icon=0&color=0)](https://visitcount.itsvg.in)
+Deep Learning & Computer Vision: PyTorch, TensorFlow, OpenCV, MediaPipe, object detection
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+Generative AI & NLP: LLMs, RAG, LangChain, LangGraph, Sentence Transformers, embeddings, prompt engineering
+
+Vector Search & Data: FAISS, ChromaDB, Pandas, NumPy, PostgreSQL, MySQL
+
+Backend & Apps: FastAPI, Flask, Streamlit, React, Node.js
+
+Tools & Platforms: Git, GitHub, Docker, Jupyter Notebook, Ollama
+GitHub Statistics
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ganesh-dhere&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=9DA7B3&icon_color=58A6FF" alt="Ganesh's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ganesh-dhere&layout=compact&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=9DA7B3" alt="Most used languages" />
+</p><p align="center">
+  <img src="https://streak-stats.demolab.com?user=ganesh-dhere&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=E6EDF3&sideLabels=9DA7B3&dates=9DA7B3&currStreakNum=E6EDF3&sideNums=E6EDF3" alt="GitHub contribution streak" />
+</p>Contribution Activity
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ganesh-dhere&bg_color=0D1117&color=9DA7B3&line=58A6FF&point=E6EDF3&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
+</p>Pac-Man Contribution Graph
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ganesh-dhere/ganesh-dhere/output/pacman.svg" width="100%" alt="Pac-Man contribution graph" />
+</p><p align="center">
+  <sub>Build · Learn · Research · Contribute</sub>
+</p>
