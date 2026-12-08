@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Minimal dark AI developer workspace" width="100%" />
+ <img src="assets/banner.png" width="100%">
 </p><h1 align="center">Ganesh Dhere</h1><p align="center">
   <strong>AI/ML Engineer · Generative AI · Data Science</strong>
 </p><p align="center">
@@ -45,8 +45,10 @@ GitHub Statistics
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=ganesh-dhere&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=9DA7B3&icon_color=58A6FF" alt="Ganesh's GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ganesh-dhere&layout=compact&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=9DA7B3" alt="Most used languages" />
-</p><p align="center">
-  <img src="https://streak-stats.demolab.com?user=ganesh-dhere&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=E6EDF3&sideLabels=9DA7B3&dates=9DA7B3&currStreakNum=E6EDF3&sideNums=E6EDF3" alt="GitHub contribution streak" />
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ganesh-dhere&show_icons=true&theme=github_dark&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ganesh-dhere&layout=compact&theme=github_dark&hide_border=true" width="48%" />
+</p>
 </p>Contribution Activity
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=ganesh-dhere&bg_color=0D1117&color=9DA7B3&line=58A6FF&point=E6EDF3&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
