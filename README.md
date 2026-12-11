@@ -1,10 +1,11 @@
 ## About Me
 
-AI/ML Engineer passionate about building practical AI solutions.
+Full Stack Developer | AI/ML Engineer passionate about building intelligent, scalable applications.
 
-- Exploring Machine Learning, Deep Learning & Generative AI.
-- Working with LLMs, RAG, NLP & Computer Vision.
-- Focused on turning ideas into useful AI-powered applications.
+- **Development:** Building end-to-end web applications and backend systems.
+- **AI/ML:** Machine Learning, Deep Learning, Computer Vision and Generative AI.
+- **GenAI:** LLMs, RAG, LangChain, LangGraph and Vector Databases.
+- **Interests:** Combining full-stack engineering with AI to solve real-world problems.
 
 ---
 
@@ -12,7 +13,7 @@ AI/ML Engineer passionate about building practical AI solutions.
 
 | Project | Description | Tech Stack |
 |---|---|---|
-| **TalkLens** | AI-powered accessibility assistant | Python, YOLO, CV |
+| **TalkLens** | AI-powered accessibility assistant | Python, YOLO, Computer Vision |
 | **VisionSpeak** | Vision assistant with audio feedback | Python, OpenCV |
 | **DocuQuery** | CPU-optimized PDF RAG application | FAISS, LLaMA.cpp |
 | **ScholarSphere AI** | Research paper recommendation | SBERT, NLP |
@@ -23,20 +24,22 @@ AI/ML Engineer passionate about building practical AI solutions.
 
 ## Tech Stack
 
-**Languages:** Python · SQL · JavaScript
+**Languages:** Python · JavaScript · TypeScript · SQL
+
+**Frontend:** React · Next.js · HTML · CSS
+
+**Backend:** Node.js · NestJS · FastAPI · Flask
+
+**Databases:** PostgreSQL · MySQL · MongoDB · ChromaDB · FAISS
 
 **AI/ML:** Scikit-learn · PyTorch · TensorFlow · OpenCV
 
-**Generative AI:** LLMs · RAG · LangChain · LangGraph · NLP
+**Generative AI:** LLMs · RAG · LangChain · LangGraph · Embeddings
 
-**Vector Databases:** FAISS · ChromaDB
-
-**Backend:** FastAPI · Flask · Streamlit · React · Node.js
-
-**Data & Tools:** Pandas · NumPy · PostgreSQL · MySQL · Docker · Git · Ollama
+**Tools & Platforms:** Git · GitHub · Docker · Streamlit · Ollama
 
 ---
 
 <p align="center">
-  <strong>BUILD · LEARN · RESEARCH · CONTRIBUTE</strong>
+  <strong>BUILD · INNOVATE · AUTOMATE · CONTRIBUTE</strong>
 </p>
